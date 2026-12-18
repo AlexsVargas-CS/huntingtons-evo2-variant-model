@@ -1,0 +1,9 @@
+pyarrow
+fsspec
+aiohttp
+pandas
+scikit-learn
+lightgbm
+matplotlib
+requests
+numpy
