@@ -1,0 +1,25 @@
+{
+  "n_sequences": 195,
+  "embedding_dim": 4096,
+  "clinical_class_majority_baseline": 0.477,
+  "Evo 2": {
+    "mae": 0.0809,
+    "r2": 1.0,
+    "acc": 0.9385,
+    "acc_boundary": 0.8,
+    "step_ratio": 0.7688,
+    "step_p": 0.936,
+    "loi_shift": 0.7125,
+    "dup_shift": 1.5046
+  },
+  "3-mer control": {
+    "mae": 1.1177,
+    "r2": 0.9952,
+    "acc": 0.9231,
+    "acc_boundary": 0.6,
+    "step_ratio": 0.8995,
+    "step_p": 0.5045,
+    "loi_shift": 3.1785,
+    "dup_shift": -0.4252
+  }
+}

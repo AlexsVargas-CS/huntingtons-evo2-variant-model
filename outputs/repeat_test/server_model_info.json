@@ -1,0 +1,7 @@
+{
+  "model": "evo2_7b",
+  "layer_name": "blocks.28.mlp.l3",
+  "pooling": "mean over token positions",
+  "dtype": "float32",
+  "embedding_dimension": 4096
+}
