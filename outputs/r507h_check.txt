@@ -1,0 +1,14 @@
+== 9EOA: FAN1 residue 507 is ARG
+   closest approach to PCNA Asp232: 2.8 A
+   to nearest DNA: 24.1 A
+   to nuclease site (Asp960, CA-CA): 69.2 A
+== 9GY0: FAN1 residue 507 is HIS
+   closest approach to PCNA Asp232: 12.7 A
+   to nearest DNA: 22.0 A
+   to nuclease site (Asp960, CA-CA): 68.1 A
+
+== Conservation (residue at the matching position in each species)
+   R377W: 10/10 species keep R; BLOSUM62 -3; {'human': 'R', 'chimp': 'R', 'mouse': 'R', 'rat': 'R', 'cow': 'R', 'dog': 'R', 'opossum': 'R', 'chicken': 'R', 'frog': 'R', 'zebrafish': 'R'}
+   R507H: 8/10 species keep R; BLOSUM62 0; {'human': 'R', 'chimp': 'R', 'mouse': 'R', 'rat': 'R', 'cow': 'P', 'dog': 'P', 'opossum': 'R', 'chicken': 'R', 'frog': 'R', 'zebrafish': 'R'}
+   K794R: 10/10 species keep K; BLOSUM62 2; {'human': 'K', 'chimp': 'K', 'mouse': 'K', 'rat': 'K', 'cow': 'K', 'dog': 'K', 'opossum': 'K', 'chicken': 'K', 'frog': 'K', 'zebrafish': 'K'}
+   R982C: 9/10 species keep R; BLOSUM62 -3; {'human': 'R', 'chimp': 'R', 'mouse': 'R', 'rat': 'R', 'cow': 'E', 'dog': 'R', 'opossum': 'R', 'chicken': 'R', 'frog': 'R', 'zebrafish': 'R'}

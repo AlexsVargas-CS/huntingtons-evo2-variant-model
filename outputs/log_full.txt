@@ -1,0 +1,90 @@
+feature set 'full': 365 features
+
+=== LOGO MLH1 ===
+                                     AUROC                n         
+scope                                  all missense     all missense
+method                                                              
+AlphaMissense                        0.931    0.928   217.0    212.0
+CADD                                 0.972    0.901   609.0    197.0
+EVEE score                           0.999    0.942  3470.0    215.0
+Our model (LightGBM)                 0.999    0.920  3470.0    215.0
+Our model (LightGBM) w/o EVEE score  0.996    0.908  3470.0    215.0
+Our model (logistic)                 0.997    0.878  3470.0    215.0
+Our model (logistic) w/o EVEE score  0.990    0.827  3470.0    215.0
+PolyPhen-2                           0.925    0.923   201.0    189.0
+REVEL                                0.931    0.911   229.0    197.0
+SIFT                                 0.770    0.912   229.0    197.0
+
+=== LOGO MSH3 ===
+                                     AUROC                n         
+scope                                  all missense     all missense
+method                                                              
+AlphaMissense                        0.696    0.696    24.0     24.0
+CADD                                 1.000    1.000   235.0     24.0
+EVEE score                           1.000    1.000  2279.0     24.0
+Our model (LightGBM)                 1.000    1.000  2279.0     24.0
+Our model (LightGBM) w/o EVEE score  1.000    1.000  2279.0     24.0
+Our model (logistic)                 0.997    0.826  2279.0     24.0
+Our model (logistic) w/o EVEE score  0.987    0.652  2279.0     24.0
+PolyPhen-2                           0.652    0.652    24.0     24.0
+REVEL                                0.783    0.783    24.0     24.0
+SIFT                                 0.783    0.783    24.0     24.0
+
+=== LOGO PMS2 ===
+                                     AUROC                n         
+scope                                  all missense     all missense
+method                                                              
+AlphaMissense                        0.997    0.997    68.0     68.0
+CADD                                 0.998    1.000   383.0     77.0
+EVEE score                           1.000    1.000  2095.0    110.0
+Our model (LightGBM)                 1.000    1.000  2095.0    110.0
+Our model (LightGBM) w/o EVEE score  0.999    0.996  2095.0    110.0
+Our model (logistic)                 0.997    0.999  2095.0    110.0
+Our model (logistic) w/o EVEE score  0.981    0.994  2095.0    110.0
+PolyPhen-2                           0.905    0.975    85.0     74.0
+REVEL                                0.978    0.978    85.0     74.0
+SIFT                                 0.886    0.900    85.0     74.0
+
+=== LOGO FAN1 ===
+                                     AUROC               n         
+scope                                  all missense    all missense
+method                                                             
+AlphaMissense                        1.000    1.000   23.0     23.0
+CADD                                 0.997    1.000   51.0     23.0
+EVEE score                           1.000    1.000  249.0     23.0
+Our model (LightGBM)                 1.000    0.955  249.0     23.0
+Our model (LightGBM) w/o EVEE score  0.999    0.909  249.0     23.0
+Our model (logistic)                 1.000    0.909  249.0     23.0
+Our model (logistic) w/o EVEE score  0.999    0.818  249.0     23.0
+PolyPhen-2                           1.000    1.000   23.0     23.0
+REVEL                                1.000    1.000   23.0     23.0
+SIFT                                 0.886    0.886   23.0     23.0
+
+=== Prospective ===
+                                     AUROC              n         
+scope                                  all missense   all missense
+method                                                            
+AlphaMissense                        0.997    0.997  40.0     40.0
+CADD                                 0.983    0.979  41.0     39.0
+EVEE score                           0.993    0.997  58.0     40.0
+Our model (LightGBM)                 0.997    1.000  58.0     40.0
+Our model (LightGBM) w/o EVEE score  0.997    1.000  58.0     40.0
+Our model (logistic)                 0.994    0.997  58.0     40.0
+Our model (logistic) w/o EVEE score  0.954    1.000  58.0     40.0
+PolyPhen-2                           0.986    0.986  39.0     39.0
+REVEL                                0.993    0.993  39.0     39.0
+SIFT                                 0.981    0.981  39.0     39.0
+
+Top features: ['pathogenicity', 'eff_pathogenic', 'd_secondary_structure_C', 'd_amino_acid_S', 'd_in_zinc_finger', 'd_region_3UTR', 'd_amino_acid_A', 'eff_grantham_c', 'd_chipseq_h3k36me3_monocyte_peak', 'd_in_ptm_subtype']
+VUS scored: 9736 | predicted pathogenic (>0.5): 2711
+     gene_name         hgvsc_short  hgvsp_short consequence_display        label  our_score
+1229      MSH3  c.1568+3_1568+6del          NaN        Splice Donor          vus   0.999911
+4988      MSH3         c.1027+1A>T          NaN        Splice Donor          vus   0.999906
+2360      MSH3         c.1027+1A>C          NaN        Splice Donor          vus   0.999904
+3293      MSH3         c.2435+2dup          NaN        Splice Donor          vus   0.999900
+2560      MSH3         c.1027+2T>C          NaN        Splice Donor          vus   0.999892
+3468      MSH3         c.2435+2T>A          NaN        Splice Donor          vus   0.999890
+3854      MSH3         c.2543+1G>T          NaN        Splice Donor          vus   0.999888
+2765      MSH3           c.2318G>T  p.Ser773Ile            Missense          vus   0.999888
+2147      MSH3  c.1896+3_1896+6del          NaN        Splice Donor          vus   0.999885
+3744      MSH3         c.2318+2T>C          NaN        Splice Donor  conflicting   0.999884
